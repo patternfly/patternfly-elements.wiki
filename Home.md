@@ -16,6 +16,8 @@ git clean -dfx -e node_module -e .husky
 - `-d` - include untracked directories
 - `-f` - force remove directories
 - `-x` - only remove files explicitly ignored by git, but (hopefully) 
+- `-e node_modules` - retain the node_modules dir
+- `-e .husky` - retain the [husky](https://github.com/typicode/husky) dir
 
 While the `-x` flag should prevent losing changes, we've experienced that it's not always reliable, so **COMMIT YOUR CHANGES FIRST** before running this command if you don't want to lose them
 
